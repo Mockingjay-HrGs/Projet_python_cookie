@@ -1,0 +1,53 @@
+{
+  "cookies": 38.02207499999274,
+  "click_power": 4.0,
+  "global_multiplier": 1.0,
+  "buildings": {
+    "Grand-mère": {
+      "name": "Grand-mère",
+      "base_cost": 15,
+      "base_cps": 0.1,
+      "count": 4,
+      "cost_factor": 1.15,
+      "multiplier": 1.0
+    },
+    "Ferme": {
+      "name": "Ferme",
+      "base_cost": 100,
+      "base_cps": 1.0,
+      "count": 0,
+      "cost_factor": 1.15,
+      "multiplier": 1.0
+    },
+    "Usine": {
+      "name": "Usine",
+      "base_cost": 1000,
+      "base_cps": 8.0,
+      "count": 0,
+      "cost_factor": 1.15,
+      "multiplier": 1.0
+    }
+  },
+  "click_upgrade": {
+    "level": 3,
+    "base_cost": 50.0,
+    "cost_factor": 1.7,
+    "increment": 1.0
+  },
+  "building_upgrade": {
+    "level_by_building": {
+      "Grand-mère": 0,
+      "Ferme": 0,
+      "Usine": 0
+    },
+    "base_cost": 100.0,
+    "cost_factor": 1.8,
+    "multiplier_per_level": 1.25
+  },
+  "global_upgrade": {
+    "level": 0,
+    "base_cost": 200.0,
+    "cost_factor": 2.0,
+    "multiplier_per_level": 1.1
+  }
+}
